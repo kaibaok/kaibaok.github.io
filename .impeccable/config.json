@@ -1,0 +1,98 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.030Z",
+        "reason": "Claude triage: table rows pad 8-12px above their 1px rule, the dark band's content sits in .wrap's gutter, the last Cashew point has no border; detector misreads these"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.049Z",
+        "reason": "Claude triage: the cards are the Cashew app's own UI drawn inside its phone mock"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.065Z",
+        "reason": "Claude triage: .ly-live comes from the kit's layout.css; the page no longer renders the float card that uses it"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.081Z",
+        "reason": "Claude triage: halo is in the kit's backgrounds.css; no ground class is used on the page"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.097Z",
+        "reason": "Claude triage: stripes are in the kit's backgrounds.css; no ground class is used on the page"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "vi/index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.112Z",
+        "reason": "Claude triage: table rows pad 8-12px above their 1px rule, the dark band's content sits in .wrap's gutter, the last Cashew point has no border; detector misreads these"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "vi/index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.128Z",
+        "reason": "Claude triage: the cards are the Cashew app's own UI drawn inside its phone mock"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "vi/index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.144Z",
+        "reason": "Claude triage: .ly-live comes from the kit's layout.css; the page no longer renders the float card that uses it"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "vi/index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.160Z",
+        "reason": "Claude triage: halo is in the kit's backgrounds.css; no ground class is used on the page"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "vi/index.html"
+        ],
+        "createdAt": "2026-11-30T23:23:00.175Z",
+        "reason": "Claude triage: stripes are in the kit's backgrounds.css; no ground class is used on the page"
+      }
+    ]
+  }
+}
