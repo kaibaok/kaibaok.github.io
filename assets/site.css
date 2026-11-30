@@ -179,3 +179,14 @@ h1, h2, .btn--xl { font-stretch: 92%; }
 @media (min-width: 1280px) { .frame.cow-frame { --ratio: 90%; } .frame > .cow-shots { align-content: center; } }
 @media (max-width: 639px) { .sl-shot { --ratio: 190%; } }
 @media (min-width: 640px) and (max-width: 1023px) { .cmp__head { align-items: start; } }
+
+/* ---------- Short desktop windows: a section grows past its screen rather than squeeze or overlap ---------- */
+@media (min-width: 1024px) {
+  main > :is(section, .section):not(.hero), footer.closing {
+    height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
+    display: flex; flex-direction: column;
+  }
+  main > :is(section, .section):not(.hero) > .wrap, footer.closing > .wrap { flex: 1 0 auto; height: auto; }
+  footer.closing > .wrap { grid-template-rows: minmax(min-content, 1fr) auto; }
+}
+.closing__cta > .btn { flex: none; }
