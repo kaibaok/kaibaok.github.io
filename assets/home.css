@@ -242,7 +242,7 @@ p { text-wrap: pretty; }
 
 /* ---------- Footer ---------- */
 .foot { background: var(--inv-bg); color: var(--inv-ink); padding: clamp(56px, 7vw, 96px) 0 32px; }
-.foot__top { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(4, minmax(0, 1fr)); gap: 32px; }
+.foot__top { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(5, minmax(0, 1fr)); gap: 32px; }
 .foot .wordmark { font-size: 1.25rem; }
 .foot__top > div:first-child p { margin: 14px 0 0; color: var(--inv-muted); max-width: 34ch; font-size: 0.9375rem; }
 .foot h4 { margin: 0 0 12px; font-size: 0.9375rem; font-weight: 700; }
