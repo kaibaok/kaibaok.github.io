@@ -67,7 +67,7 @@
 
   --gutter: clamp(16px, 4vw, 40px);
   --wrap: 1120px;
-  --measure: 68ch;
+  --measure: 60ch;           /* ~75 characters in the rounded body face */
   --radius-sm: 10px;
   --radius-lg: 22px;
   /* Sticker outline + drop, the in-game "chunky" look (device frames, buttons, HUD chips) */
@@ -157,8 +157,8 @@ p { margin: 0 0 1em; }
   display: inline-block; padding: 10px 12px; border-radius: 999px;
   font-weight: 700; font-size: var(--step--1); text-decoration: none;
 }
-.site-nav a:hover { background: rgb(255 255 255 / 0.16); }
-.site-nav a[aria-current="page"] { background: rgb(255 255 255 / 0.2); }
+.site-nav a:hover { background: rgb(0 0 0 / 0.14); }
+.site-nav a[aria-current="page"] { background: rgb(0 0 0 / 0.22); }
 .site-header .lang {
   display: inline-block; border: 2px solid rgb(255 255 255 / 0.7); border-radius: 999px;
   padding: 8px 14px; font-weight: 700; font-size: var(--step--1); text-decoration: none; line-height: 1.4;
@@ -258,7 +258,7 @@ p { margin: 0 0 1em; }
 .show-row img {
   border: 4px solid var(--edge); border-radius: var(--radius-lg); box-shadow: 0 8px 0 var(--drop);
 }
-.show-row h3 { font-size: var(--step-3); margin-bottom: 10px; }
+.show-row h3 { font-size: var(--step-3); margin-bottom: 10px; text-wrap: balance; }
 .show-row p { max-width: 46ch; color: var(--text); }
 .show-row ul { margin: 0; padding-left: 1.2em; max-width: 46ch; }
 .show-row li { margin-bottom: 6px; }
@@ -319,6 +319,7 @@ p { margin: 0 0 1em; }
 .toc a:hover { color: var(--link); text-decoration: underline; }
 
 .prose { max-width: var(--measure); min-width: 0; }
+p, li { text-wrap: pretty; }
 .prose h2 {
   font-size: var(--step-3); text-wrap: balance; margin: 2.2em 0 0.5em; scroll-margin-top: 20px; color: var(--text);
 }

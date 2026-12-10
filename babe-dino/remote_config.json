@@ -6,13 +6,18 @@
     "formats": {
       "banner": true,
       "interstitial": true,
-      "rewarded": true,
-      "rewardedInterstitial": true,
-      "appOpen": true,
-      "native": true
+      "rewarded": true
     },
-    "interstitialIntervalSec": 90,
+    "units": {
+      "banner_man_chinh": true,
+      "banner_trong_game": true,
+      "interstitial_sau_luot_choi": true,
+      "rewarded_10_sao": true
+    },
+    "interstitialIntervalSec": 60,
     "adFreeLaunches": 1
   },
-  "updatedAt": "2026-12-08T03:20:19.350Z"
+  "ios": {},
+  "android": {},
+  "updatedAt": "2026-12-10T00:00:00.000Z"
 }
