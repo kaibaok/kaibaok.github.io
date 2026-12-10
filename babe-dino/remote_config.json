@@ -2,9 +2,9 @@
   "version": 1,
   "refreshSec": 3600,
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "formats": {
-      "banner": true,
+      "banner": false,
       "interstitial": true,
       "rewarded": true
     },
