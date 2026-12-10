@@ -4,7 +4,7 @@
   "ads": {
     "enabled": true,
     "formats": {
-      "banner": false,
+      "banner": true,
       "interstitial": true,
       "rewarded": true
     },
@@ -12,7 +12,7 @@
       "banner_man_chinh": true,
       "banner_trong_game": true,
       "interstitial_sau_luot_choi": true,
-      "rewarded_10_sao": true
+      "rewarded_10_sao": false
     },
     "interstitialIntervalSec": 60,
     "adFreeLaunches": 1
