@@ -304,7 +304,7 @@ p + p, p + ul, ul + p { margin-top: 0.9em; }
 }
 .hero-cta p { margin: 0; color: var(--on-navy-muted); font-size: var(--step--1); max-width: 22rem; }
 
-/* Four screenshots laid out like pages on the scanner bed, crossing into the desk below */
+/* Five screenshots laid out like pages on the scanner bed, crossing into the desk below */
 .shots {
   list-style: none;
   padding: 0 0 0.75rem;
@@ -327,8 +327,8 @@ p + p, p + ul, ul + p { margin-top: 0.9em; }
 @media (min-width: 760px) {
   .shots {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: clamp(0.75rem, 0.4rem + 1.5vw, 1.75rem);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(0.75rem, 0.4rem + 1.2vw, 1.5rem);
     margin-inline: 0;
     padding: 0;
     overflow: visible;
