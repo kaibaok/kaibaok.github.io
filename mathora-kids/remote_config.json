@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "refreshSec": 3600,
+  "ads": {
+    "enabled": true,
+    "formats": {
+      "banner": true,
+      "interstitial": true,
+      "rewarded": true,
+      "rewardedInterstitial": true,
+      "appOpen": true,
+      "native": true
+    },
+    "units": {},
+    "interstitialIntervalSec": 90,
+    "adFreeLaunches": 1
+  },
+  "updatedAt": "2026-12-09T05:44:21.779Z"
+}
