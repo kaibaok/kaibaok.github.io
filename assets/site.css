@@ -158,7 +158,7 @@ h1, h2, .btn--xl { font-stretch: 92%; }
 }
 @media (min-width: 1024px) and (max-width: 1279px) { .frame.cow-frame { --ratio: 112%; } .frame > .cow-shots { grid-template-columns: 1fr; } }
 
-/* ---------- Paperlane: its library screen in the hero, its screens in its own section ---------- */
+/* ---------- Scanfold: its library screen in the hero, its screens in its own section ---------- */
 .duo__scan { position: absolute; z-index: 2; left: 40px; top: 316px; width: 170px; border-radius: var(--r-md); overflow: hidden; box-shadow: var(--shot-shadow); }
 .duo__scan img { display: block; width: 100%; height: auto; }
 .sl-shot { --ratio: 100%; background: #1a2233; }

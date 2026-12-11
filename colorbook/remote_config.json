@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "refreshSec": 3600,
+  "ads": {
+    "enabled": true,
+    "formats": {
+      "banner": true,
+      "interstitial": true
+    },
+    "units": {
+      "banner_kham_pha": true,
+      "banner_tao_tranh": true,
+      "banner_thu_vien": true,
+      "banner_to_mau": true,
+      "interstitial_roi_trang_to": true
+    },
+    "interstitialIntervalSec": 600,
+    "adFreeLaunches": 1
+  },
+  "ios": {},
+  "android": {},
+  "updatedAt": "2026-12-11T00:00:00.000Z"
+}
