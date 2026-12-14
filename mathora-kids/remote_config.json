@@ -2,7 +2,7 @@
   "version": 1,
   "refreshSec": 3600,
   "ads": {
-    "enabled": true,
+    "enabled": false,
     "formats": {
       "banner": true,
       "interstitial": true,
@@ -22,5 +22,5 @@
     "interstitialIntervalSec": 90,
     "adFreeLaunches": 1
   },
-  "updatedAt": "1970-01-01T00:00:00.000Z"
+  "updatedAt": "2026-12-14T04:52:50.815Z"
 }
