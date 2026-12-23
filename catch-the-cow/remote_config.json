@@ -10,10 +10,10 @@
       "between_levels": true
     },
     "intervalSec": {
-      "interstitial": 90
+      "interstitial": 120
     },
-    "interstitialIntervalSec": 90,
+    "interstitialIntervalSec": 120,
     "adFreeLaunches": 1
   },
-  "updatedAt": "2026-12-23T07:43:34.979Z"
+  "updatedAt": "2026-12-23T08:27:13.663Z"
 }
