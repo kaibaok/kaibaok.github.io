@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "refreshSec": 300,
+  "ads": {
+    "enabled": true,
+    "formats": {
+      "interstitial": true
+    },
+    "units": {
+      "between_levels": true
+    },
+    "intervalSec": {
+      "interstitial": 90
+    },
+    "interstitialIntervalSec": 90,
+    "adFreeLaunches": 1
+  },
+  "updatedAt": "2026-12-23T07:43:34.979Z"
+}
